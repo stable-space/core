@@ -1,0 +1,5 @@
+./stable.php                 export-ignore
+./.env.example               export-ignore
+./docker-compose.yml         export-ignore
+./.gitignore                 export-ignore
+./.gitattributes             export-ignore
