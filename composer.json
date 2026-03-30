@@ -1,0 +1,12 @@
+{
+    "name": "stable/core",
+    "type": "library",
+    "license": "MIT",
+    "autoload": {
+        "psr-4": {
+            "Stable\\Core\\": "src/"
+        }
+    },
+    "minimum-stability": "dev",
+    "require": {}
+}
